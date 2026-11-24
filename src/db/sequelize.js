@@ -40,6 +40,7 @@ const NftHolder = require('./models/NftHolder')
 const Subscription = require('./models/Subscription')
 const VipSupportGroup = require('./models/VipSupportGroup')
 const AuthKey = require('./models/AuthKey')
+const ApiKey = require('./models/ApiKey')
 const UpdateState = require('./models/UpdateState')
 const AppState = require('./models/AppState')
 const EvmMethodLabel = require('./models/EvmMethodLabel')
@@ -104,6 +105,7 @@ const db = {
   Subscription: Subscription.init(sequelize, Sequelize),
   VipSupportGroup: VipSupportGroup.init(sequelize, Sequelize),
   AuthKey: AuthKey.init(sequelize, Sequelize),
+  ApiKey: ApiKey.init(sequelize, Sequelize),
   EvmMethodLabel: EvmMethodLabel.init(sequelize, Sequelize),
   Block: Block.init(sequelize, Sequelize),
   Etf: Etf.init(sequelize, Sequelize),
